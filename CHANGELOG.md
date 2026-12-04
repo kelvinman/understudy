@@ -4,6 +4,19 @@ What changed in Understudy, newest first. Each entry names the classes it touche
 
 ## Unreleased
 
+## 2026-12-04: Fonts that come with the tokens
+
+One less step to set up a page. Pasting the tokens now brings both fonts with it, and the docs say more plainly how to copy Understudy in.
+
+#### Fonts that come with the tokens
+
+Paste the tokens at the top of a page and both typefaces load with them, Figtree for the interface and Source Serif 4 for titles and reading. A page no longer needs its own font links, and the fonts no longer go missing when the tokens sit above the components.
+
+#### Smaller improvements
+
+- The copy instructions say to keep the tokens first, and why, right where you copy them
+- The README lists every place the serif is used, not only Workspace titles
+
 ### Changed
 
 - The copy instructions now say to keep `tokens.css` first, and why, right where you copy them: on the homepage, in the prompt it copies, and at the start of the README's By hand step. Before, the reason sat at the end of the README's paragraph, where it was easy to miss. No change to `components.css`.
